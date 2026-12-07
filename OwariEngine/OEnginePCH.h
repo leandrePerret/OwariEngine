@@ -1,5 +1,4 @@
 #pragma once
-#pragma once
 
 // Windows / Win32
 #ifndef WIN32_LEAN_AND_MEAN
@@ -8,15 +7,19 @@
 #ifndef NOMINMAX
 #define NOMINMAX
 #endif
+
+#pragma warning(push, 0)
+
 #include <Windows.h>
 #include <wrl/client.h>
 
 // DirectX 12 & Math
 #include <d3d12.h>
+#include <d3dx12/d3dx12.h>
 #include <dxgi1_6.h>
 #include <DirectXMath.h>
-// Uncomment once you add Vendor/DirectX-Headers:
-// #include <d3dx12.h>
+
+#pragma warning(pop)
 
 // Heavy C++ Standard Library (STL) headers
 #include <cstdint>
