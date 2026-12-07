@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="OwariEngine/OwariEngine.vcxproj" Id="b2cb1fb6-42aa-42d0-a7c6-cb941c620fcc" />
+  <Project Path="PongGame/PongGame.vcxproj" Id="43481f06-9623-4766-a520-b36f2029865c" />
+</Solution>

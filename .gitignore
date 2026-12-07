@@ -1,0 +1,59 @@
+# --- OwariEngine Custom Build Outputs ---
+Build/
+
+# --- Visual Studio User & Cache Files ---
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.VC.VC.opendb
+Browse.VC.db
+ipch/
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+*.cachefile
+
+# --- Default VS Build Folders (safety net) ---
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ARM64/
+bin/
+obj/
+packages/
+
+# --- Compiled C++ & Shader Artifacts ---
+*.obj
+*.o
+*.pch
+*.pdb
+*.idb
+*.ilk
+*.exp
+*.tlog
+*.lastbuildstate
+*.sbr
+*.bsc
+*.log
+*.exe
+*.cso
+*.lib
+*.dll
+
+# --- Keep Third-Party Binaries Inside Vendor/ ---
+# Ensures DXC (dxcompiler.dll, dxil.dll) and Agility SDK (D3D12Core.dll) are tracked
+!Vendor/**/*.dll
+!Vendor/**/*.lib
+
+# --- Crash Dumps & OS Junk ---
+*.dmp
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
